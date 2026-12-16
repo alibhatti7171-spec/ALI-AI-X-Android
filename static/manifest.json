@@ -1,0 +1,22 @@
+{
+  "name": "ALI AI X - Muhammad Ali Gohar",
+  "short_name": "ALI AI X",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06101e",
+  "theme_color": "#071426",
+  "description": "Android personal assistant",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
